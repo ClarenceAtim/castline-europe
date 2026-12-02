@@ -1,0 +1,112 @@
+sku,name,category,subcategory,price_eur,variants,slug
+CE-1001,"Carp Boilies Strawberry",fishing-bait,carp-boilies,12.99,"15 mm · 1 kg; 20 mm · 1 kg; 20 mm · 5 kg",carp-boilies-strawberry
+CE-1002,"Carp Boilies Krill & Squid",fishing-bait,carp-boilies,14.99,"15 mm · 1 kg; 20 mm · 1 kg; 24 mm · 5 kg",carp-boilies-krill-squid
+CE-1003,"Carp Boilies Scopex",fishing-bait,carp-boilies,12.49,"15 mm · 1 kg; 20 mm · 1 kg",carp-boilies-scopex
+CE-1004,"Carp Boilies Tiger Nut",fishing-bait,carp-boilies,13.99,"15 mm · 1 kg; 20 mm · 5 kg",carp-boilies-tiger-nut
+CE-1005,"Pop-Up Boilies White",fishing-bait,pop-up-boilies,7.99,"12 mm; 14 mm; 16 mm",pop-up-boilies-white
+CE-1006,"Pop-Up Boilies Pink",fishing-bait,pop-up-boilies,7.99,"12 mm; 14 mm",pop-up-boilies-pink
+CE-1007,"Pop-Up Boilies Yellow",fishing-bait,pop-up-boilies,7.49,"12 mm; 16 mm",pop-up-boilies-yellow
+CE-1008,"Wafters Dumbell Krill",fishing-bait,wafters,6.99,"12 mm; 15 mm",wafters-dumbell-krill
+CE-1009,"Wafters Round Scopex",fishing-bait,wafters,6.49,"12 mm; 15 mm",wafters-round-scopex
+CE-1010,"Carp Pellets 4 mm",fishing-bait,fishing-pellets,6.99,"900 g; 3 kg",carp-pellets-4-mm
+CE-1011,"Carp Pellets 8 mm",fishing-bait,fishing-pellets,7.49,"900 g; 3 kg",carp-pellets-8-mm
+CE-1012,"Method Pellets 2 mm",fishing-bait,fishing-pellets,5.99,"900 g; 2 kg",method-pellets-2-mm
+CE-1013,"Feeder Groundbait Sweet",fishing-bait,groundbait,5.99,"1 kg; 2 kg",feeder-groundbait-sweet
+CE-1014,"Method Groundbait Krill",fishing-bait,groundbait,6.49,"1 kg; 2 kg",method-groundbait-krill
+CE-1015,"Dark Groundbait",fishing-bait,groundbait,5.49,"1 kg",dark-groundbait
+CE-1016,"Bait Soak Strawberry",fishing-bait,liquid-attractants,6.99,"250 ml",bait-soak-strawberry
+CE-1017,"Liquid Food Krill",fishing-bait,liquid-attractants,8.99,"500 ml",liquid-food-krill
+CE-1018,"Hookbait Glug Scopex",fishing-bait,liquid-attractants,5.99,"100 ml",hookbait-glug-scopex
+CE-1019,"Artificial Corn",fishing-bait,artificial-baits,3.99,"10 pcs; 25 pcs",artificial-corn
+CE-1020,"Artificial Sweetcorn Sinking",fishing-bait,artificial-baits,3.49,"10 pcs",artificial-sweetcorn-sinking
+CE-1021,"Imitation Maggots",fishing-bait,artificial-baits,3.99,"20 pcs",imitation-maggots
+CE-1022,"Soft Plastic Shad 7 cm",fishing-lures,soft-plastic-lures,4.99,"Natural; Chartreuse; Motor Oil",soft-plastic-shad-7-cm
+CE-1023,"Soft Plastic Shad 10 cm",fishing-lures,soft-plastic-lures,5.99,"Natural; Fire Tiger",soft-plastic-shad-10-cm
+CE-1024,"Creature Bait 8 cm",fishing-lures,soft-plastic-lures,4.49,"Green Pumpkin; Black",creature-bait-8-cm
+CE-1025,"Artificial Worm 10 cm",fishing-lures,fishing-worms,3.99,"Natural; Pink",artificial-worm-10-cm
+CE-1026,"Floating Worm 12 cm",fishing-lures,fishing-worms,4.49,"Watermelon; Junebug",floating-worm-12-cm
+CE-1027,"Crankbait Shallow 5 cm",fishing-lures,crankbaits,8.99,"Perch; Roach",crankbait-shallow-5-cm
+CE-1028,"Crankbait Deep 7 cm",fishing-lures,crankbaits,9.99,"Perch; Fire Tiger",crankbait-deep-7-cm
+CE-1029,"Jerkbait 11 cm Suspending",fishing-lures,jerkbaits,12.99,"Roach; Perch",jerkbait-11-cm-suspending
+CE-1030,"Glider Jerkbait 14 cm",fishing-lures,jerkbaits,15.99,"Natural Pike",glider-jerkbait-14-cm
+CE-1031,"Topwater Popper 7 cm",fishing-lures,topwater-lures,8.49,"Frog; White",topwater-popper-7-cm
+CE-1032,"Walking Bait 10 cm",fishing-lures,topwater-lures,9.49,"Chrome",walking-bait-10-cm
+CE-1033,"Casting Spoon 18 g",fishing-lures,metal-jigs-spoons,4.99,"Silver; Gold",casting-spoon-18-g
+CE-1034,"Metal Jig 20 g",fishing-lures,metal-jigs-spoons,5.49,"Silver/Blue",metal-jig-20-g
+CE-1035,"Spinnerbait 14 g",fishing-lures,metal-jigs-spoons,7.99,"White; Chartreuse",spinnerbait-14-g
+CE-1036,"Jig Heads 5 g",fishing-lures,jig-heads,3.49,"5 pcs",jig-heads-5-g
+CE-1037,"Jig Heads 10 g",fishing-lures,jig-heads,3.99,"5 pcs",jig-heads-10-g
+CE-1038,"Stand-Up Jig Heads 7 g",fishing-lures,jig-heads,4.49,"5 pcs",stand-up-jig-heads-7-g
+CE-1039,"Carp Hooks Wide Gape",carp-fishing,carp-hooks,4.99,"Size 4; Size 6; Size 8",carp-hooks-wide-gape
+CE-1040,"Carp Hooks Curve Shank",carp-fishing,carp-hooks,5.49,"Size 4; Size 6",carp-hooks-curve-shank
+CE-1041,"Ready Hair Rigs",carp-fishing,hair-rigs,5.99,"Size 6; Size 8",ready-hair-rigs
+CE-1042,"Ronnie Rigs",carp-fishing,hair-rigs,6.99,"Size 4; Size 6",ronnie-rigs
+CE-1043,"Bite Alarm Single",carp-fishing,bite-alarms,19.99,"Standard",bite-alarm-single
+CE-1044,"Bite Alarm Set 3+1",carp-fishing,bite-alarms,59.99,"3 alarms + receiver",bite-alarm-set-3-1
+CE-1045,"PVA Bags Solid",carp-fishing,pva-bags-mesh,4.99,"70 × 110 mm · 25 pcs",pva-bags-solid
+CE-1046,"PVA Mesh Refill 25 mm",carp-fishing,pva-bags-mesh,5.49,"5 m",pva-mesh-refill-25-mm
+CE-1047,"Boilie Stops",carp-fishing,carp-accessories,2.99,"Clear; Brown",boilie-stops
+CE-1048,"Baiting Needle Set",carp-fishing,carp-accessories,4.49,"3 pcs",baiting-needle-set
+CE-1049,"Anti-Tangle Sleeves",carp-fishing,carp-accessories,3.49,"20 pcs",anti-tangle-sleeves
+CE-1050,"Coarse Hooks Barbless",fishing-tackle,fishing-hooks,2.99,"Size 10; Size 12; Size 14",coarse-hooks-barbless
+CE-1051,"Feeder Hooks",fishing-tackle,fishing-hooks,3.49,"Size 8; Size 10",feeder-hooks
+CE-1052,"Treble Hooks",fishing-tackle,fishing-hooks,4.99,"Size 4; Size 6",treble-hooks
+CE-1053,"Monofilament Line 0.30 mm",fishing-tackle,fishing-lines,6.99,"300 m",monofilament-line-0-30-mm
+CE-1054,"Braided Line 8-Strand",fishing-tackle,fishing-lines,14.99,"150 m · 0.16 mm",braided-line-8-strand
+CE-1055,"Feeder Line 0.22 mm",fishing-tackle,fishing-lines,5.99,"300 m",feeder-line-0-22-mm
+CE-1056,"Fluorocarbon Leader 0.40 mm",fishing-tackle,fluorocarbon-leaders,8.99,"50 m",fluorocarbon-leader-0-40-mm
+CE-1057,"Ready Fluorocarbon Leaders",fishing-tackle,fluorocarbon-leaders,5.49,"3 pcs · 30 cm",ready-fluorocarbon-leaders
+CE-1058,"Split Shot Dispenser",fishing-tackle,weights-sinkers,3.99,"4 sizes",split-shot-dispenser
+CE-1059,"Inline Leads 60 g",fishing-tackle,weights-sinkers,4.99,"3 pcs",inline-leads-60-g
+CE-1060,"Feeder Weights 40 g",fishing-tackle,weights-sinkers,4.49,"3 pcs",feeder-weights-40-g
+CE-1061,"Rolling Swivels",fishing-tackle,swivels-clips,2.99,"Size 8 · 20 pcs",rolling-swivels
+CE-1062,"Quick-Change Clips",fishing-tackle,swivels-clips,3.49,"10 pcs",quick-change-clips
+CE-1063,"Snap Links",fishing-tackle,swivels-clips,2.99,"10 pcs",snap-links
+CE-1064,"Waggler Floats Set",fishing-tackle,floats,4.99,"3 pcs",waggler-floats-set
+CE-1065,"Pole Floats",fishing-tackle,floats,5.49,"3 pcs",pole-floats
+CE-1066,"Lure Box Double-Sided",fishing-accessories,tackle-boxes,9.99,"Standard",lure-box-double-sided
+CE-1067,"Rig Box with Pins",fishing-accessories,tackle-boxes,12.99,"Standard",rig-box-with-pins
+CE-1068,"Hook Box Small",fishing-accessories,tackle-boxes,5.99,"Standard",hook-box-small
+CE-1069,"Fishing Backpack 25 L",fishing-accessories,fishing-bags,34.99,"Green",fishing-backpack-25-l
+CE-1070,"Tackle Carryall",fishing-accessories,fishing-bags,29.99,"Standard",tackle-carryall
+CE-1071,"Carp Landing Net 42"",fishing-accessories,landing-nets,39.99,"42 inch",carp-landing-net-42
+CE-1072,"Predator Landing Net",fishing-accessories,landing-nets,24.99,"Foldable",predator-landing-net
+CE-1073,"Fishing Pliers",fishing-accessories,fishing-tools,9.99,"Standard",fishing-pliers
+CE-1074,"Braid Scissors",fishing-accessories,fishing-tools,5.99,"Standard",braid-scissors
+CE-1075,"Disgorger Set",fishing-accessories,fishing-tools,3.99,"3 pcs",disgorger-set
+CE-1076,"Bank Stick 60 cm",fishing-accessories,rod-holders,6.99,"Single",bank-stick-60-cm
+CE-1077,"Rod Rest Head",fishing-accessories,rod-holders,3.99,"Single",rod-rest-head
+CE-1078,"Spinning Rod 2.10 m",rods-reels,spinning-rods,49.99,"5–20 g",spinning-rod-2-10-m
+CE-1079,"Spinning Rod 2.40 m",rods-reels,spinning-rods,59.99,"10–30 g",spinning-rod-2-40-m
+CE-1080,"Carp Rod 12 ft 3 lb",rods-reels,carp-rods,79.99,"12 ft",carp-rod-12-ft-3-lb
+CE-1081,"Carp Rod 10 ft 3 lb",rods-reels,carp-rods,69.99,"10 ft",carp-rod-10-ft-3-lb
+CE-1082,"Feeder Rod 3.60 m",rods-reels,feeder-rods,64.99,"60 g",feeder-rod-3-60-m
+CE-1083,"Spinning Reel 3000",rods-reels,spinning-reels,39.99,"3000",spinning-reel-3000
+CE-1084,"Spinning Reel 4000",rods-reels,spinning-reels,44.99,"4000",spinning-reel-4000
+CE-1085,"Baitcasting Reel",rods-reels,baitcasting-reels,69.99,"Left hand; Right hand",baitcasting-reel
+CE-1086,"Carp Boilies Garlic",fishing-bait,carp-boilies,13.49,"15 mm · 1 kg; 20 mm · 1 kg",carp-boilies-garlic
+CE-1087,"Carp Boilies Pineapple",fishing-bait,carp-boilies,12.99,"15 mm · 1 kg; 20 mm · 5 kg",carp-boilies-pineapple
+CE-1088,"Pop-Up Boilies Orange",fishing-bait,pop-up-boilies,7.49,"12 mm; 14 mm",pop-up-boilies-orange
+CE-1089,"Halibut Pellets 14 mm",fishing-bait,fishing-pellets,8.49,"900 g; 3 kg",halibut-pellets-14-mm
+CE-1090,"Bream Groundbait",fishing-bait,groundbait,5.49,"1 kg; 2 kg",bream-groundbait
+CE-1091,"Bait Soak Krill",fishing-bait,liquid-attractants,6.99,"250 ml",bait-soak-krill
+CE-1092,"Soft Plastic Craw 9 cm",fishing-lures,soft-plastic-lures,4.99,"Brown; Black/Blue",soft-plastic-craw-9-cm
+CE-1093,"Drop Shot Minnow 8 cm",fishing-lures,soft-plastic-lures,4.49,"Natural; Pink",drop-shot-minnow-8-cm
+CE-1094,"Crankbait 4 cm UL",fishing-lures,crankbaits,7.99,"Perch; Trout",crankbait-4-cm-ul
+CE-1095,"Spinner 8 g",fishing-lures,metal-jigs-spoons,3.99,"Silver; Copper",spinner-8-g
+CE-1096,"Cheburashka Weights",fishing-lures,jig-heads,3.99,"5 g · 5 pcs; 10 g · 5 pcs",cheburashka-weights
+CE-1097,"Carp Hooks Long Shank",carp-fishing,carp-hooks,5.49,"Size 4; Size 6",carp-hooks-long-shank
+CE-1098,"Blow-Back Rigs",carp-fishing,hair-rigs,6.49,"Size 6",blow-back-rigs
+CE-1099,"PVA Mesh 37 mm",carp-fishing,pva-bags-mesh,5.99,"5 m",pva-mesh-37-mm
+CE-1100,"Lead Clips & Rubbers",carp-fishing,carp-accessories,3.99,"10 pcs",lead-clips-rubbers
+CE-1101,"Drop Shot Hooks",fishing-tackle,fishing-hooks,3.99,"Size 2; Size 4",drop-shot-hooks
+CE-1102,"Carp Mono 0.35 mm",fishing-tackle,fishing-lines,9.99,"600 m",carp-mono-0-35-mm
+CE-1103,"Pear Leads 80 g",fishing-tackle,weights-sinkers,5.49,"3 pcs",pear-leads-80-g
+CE-1104,"Ring Swivels",fishing-tackle,swivels-clips,3.49,"10 pcs",ring-swivels
+CE-1105,"Sliding Floats",fishing-tackle,floats,4.49,"3 pcs",sliding-floats
+CE-1106,"Bait Box with Dividers",fishing-accessories,tackle-boxes,7.99,"Standard",bait-box-with-dividers
+CE-1107,"Hook Sharpener",fishing-accessories,fishing-tools,4.99,"Standard",hook-sharpener
+CE-1108,"Butt Grips",fishing-accessories,rod-holders,4.49,"2 pcs",butt-grips
+CE-1109,"Ultralight Rod 1.98 m",rods-reels,spinning-rods,44.99,"1–7 g",ultralight-rod-1-98-m
+CE-1110,"Spinning Reel 2000",rods-reels,spinning-reels,34.99,"2000",spinning-reel-2000
+CE-1111,"Method Feeder Rod 3.30 m",rods-reels,feeder-rods,59.99,"50 g",method-feeder-rod-3-30-m
