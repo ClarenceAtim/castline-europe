@@ -8,7 +8,10 @@
 *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.5}
 .bar{background:var(--gold);text-align:center;padding:.4rem;font-size:.9rem;font-weight:bold}
 header{background:var(--green);color:#fff;position:sticky;top:0;z-index:50}
-.hbar{display:flex;align-items:center;justify-content:space-between;max-width:1240px;margin:auto;padding:.7rem 1rem;gap:.6rem}
+.hbar{display:flex;align-items:center;justify-content:space-between;max-width:1240px;margin:auto;padding:.7rem 1rem;gap:.6rem;flex-wrap:wrap}
+.hsearch{display:flex;gap:.4rem;flex:1 1 280px;max-width:520px}.hsearch input{margin:0;background:#fff}.hsearch button{background:var(--gold);border:none;border-radius:8px;padding:.6rem 1rem;font-weight:bold;cursor:pointer;color:#173d2c}
+.searchbar{display:flex;gap:.5rem;max-width:680px;margin:1rem auto 0}.searchbar input{margin:0;background:#fff}.searchbar .button{white-space:nowrap}
+.shop-search{display:flex;gap:.5rem;align-items:flex-start}.shop-search input{margin-top:.3rem}.shop-search .button{margin-top:.3rem;white-space:nowrap}
 .brand{color:#fff;text-decoration:none;font-size:1.3rem;font-weight:bold;letter-spacing:.5px}
 .burger{background:none;border:2px solid #fff;color:#fff;border-radius:8px;font-size:1.2rem;padding:.1rem .55rem;cursor:pointer}
 nav{display:none;flex-direction:column;padding:0 1rem 1rem;max-width:1240px;margin:auto}nav.open{display:flex}
@@ -42,8 +45,8 @@ input,textarea,select{width:100%;padding:.6rem;margin:.3rem 0 .9rem;border:1px s
 h1{font-size:1.8rem}h1,h2,p,td{overflow-wrap:anywhere}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Castline Europe", "url": "https://castline-europe.vercel.app"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://castline-europe.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Fishing Bait", "item": "https://castline-europe.vercel.app/fishing-bait/"}, {"@type": "ListItem", "position": 3, "name": "Groundbait", "item": "https://castline-europe.vercel.app/fishing-bait/groundbait/"}]}</script></head><body data-slug="">
 <div class="bar">Specialist fishing bait &amp; tackle for Europe · Prices in EUR · GBP available</div>
-<header><div class="hbar"><a class="brand" href="https://castline-europe.vercel.app/">🎣 Castline Europe</a><span><button class="button alt" data-cur="EUR">EUR</button> <button class="button alt" data-cur="GBP">GBP</button> <a href="https://castline-europe.vercel.app/wishlist/" style="color:#fff;text-decoration:none">♥ <span class="wish-count">0</span></a> <a href="https://castline-europe.vercel.app/cart/" style="color:#fff;text-decoration:none">Cart (<span class="cart-count">0</span>)</a> <button class="burger" aria-label="Menu">☰</button></span></div><nav>
-<a href="https://castline-europe.vercel.app/">Home</a><a href="https://castline-europe.vercel.app/shop/">Shop all</a><a href="https://castline-europe.vercel.app/fishing-bait/">Fishing Bait</a><a href="https://castline-europe.vercel.app/fishing-lures/">Fishing Lures</a><a href="https://castline-europe.vercel.app/carp-fishing/">Carp Fishing</a><a href="https://castline-europe.vercel.app/fishing-tackle/">Fishing Tackle</a><a href="https://castline-europe.vercel.app/fishing-accessories/">Fishing Accessories</a><a href="https://castline-europe.vercel.app/rods-reels/">Rods & Reels</a>
+<header><div class="hbar"><a class="brand" href="https://castline-europe.vercel.app/">🎣 Castline Europe</a><form class="hsearch" action="https://castline-europe.vercel.app/shop/" method="get" role="search"><input name="q" type="search" placeholder="Search boilies, lures, rods, bait boats…" aria-label="Search products"><button type="submit">Search</button></form><span><button class="button alt" data-cur="EUR">EUR</button> <button class="button alt" data-cur="GBP">GBP</button> <a href="https://castline-europe.vercel.app/wishlist/" style="color:#fff;text-decoration:none">♥ <span class="wish-count">0</span></a> <a href="https://castline-europe.vercel.app/cart/" style="color:#fff;text-decoration:none">Cart (<span class="cart-count">0</span>)</a> <button class="burger" aria-label="Menu">☰</button></span></div><nav>
+<a href="https://castline-europe.vercel.app/">Home</a><a href="https://castline-europe.vercel.app/shop/">Shop all</a><a href="https://castline-europe.vercel.app/fishing-bait/">Fishing Bait</a><a href="https://castline-europe.vercel.app/fishing-lures/">Fishing Lures</a><a href="https://castline-europe.vercel.app/carp-fishing/">Carp Fishing</a><a href="https://castline-europe.vercel.app/fishing-tackle/">Fishing Tackle</a><a href="https://castline-europe.vercel.app/fishing-accessories/">Fishing Accessories</a><a href="https://castline-europe.vercel.app/rods-reels/">Rods & Reels</a><a href="https://castline-europe.vercel.app/premium-electric/">Premium Electric</a><a href="https://castline-europe.vercel.app/fly-fishing/">Fly Fishing</a><a href="https://castline-europe.vercel.app/sea-fishing/">Sea Fishing</a><a href="https://castline-europe.vercel.app/ice-fishing/">Ice Fishing</a><a href="https://castline-europe.vercel.app/fishing-clothing/">Fishing Clothing</a><a href="https://castline-europe.vercel.app/boats-kayaks/">Boats & Kayaks</a>
 <a href="https://castline-europe.vercel.app/blog/">Fishing guides</a><a href="https://castline-europe.vercel.app/shipping/">Delivery</a><a href="https://castline-europe.vercel.app/faq/">FAQ</a><a href="https://castline-europe.vercel.app/contact/">Contact</a></nav></header>
 <main><p class='crumbs'><a href='https://castline-europe.vercel.app/'>Home</a> › <a href='https://castline-europe.vercel.app/fishing-bait/'>Fishing Bait</a> › Groundbait</p><h1>Groundbait</h1><p>Feeder and method groundbaits for carp, bream and roach.</p><div class='grid'><div class="card" data-cat="fishing-bait" data-name="Feeder Groundbait Sweet" data-price="5.99">
 <a href="https://castline-europe.vercel.app/product/feeder-groundbait-sweet/"><img src="https://castline-europe.vercel.app/images/MhcWRAtSsro.jpg" alt="Feeder Groundbait Sweet" loading="lazy"></a>
@@ -61,87 +64,87 @@ h1{font-size:1.8rem}h1,h2,p,td{overflow-wrap:anywhere}
 <p class="price" data-eur="5.49">€5,49</p>
 <button class="button" data-add="dark-groundbait" data-name="Dark Groundbait" data-price="5.49">Add to cart</button>
 <button class="button alt" data-wish="dark-groundbait">♡ Wishlist</button></div></div><div class="card" data-cat="fishing-bait" data-name="Bream Groundbait" data-price="5.49">
-<a href="https://castline-europe.vercel.app/product/bream-groundbait/"><img src="https://castline-europe.vercel.app/images/pmfJuntNxeQ.jpg" alt="Bream Groundbait" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/bream-groundbait/"><img src="https://castline-europe.vercel.app/images/yZZiuIPznUM.jpg" alt="Bream Groundbait" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/bream-groundbait/">Bream Groundbait</a><p>Sweet bream mix; fine texture</p>
 <p class="price" data-eur="5.49">€5,49</p>
 <button class="button" data-add="bream-groundbait" data-name="Bream Groundbait" data-price="5.49">Add to cart</button>
 <button class="button alt" data-wish="bream-groundbait">♡ Wishlist</button></div></div><div class="card" data-cat="fishing-bait" data-name="Feeder Groundbait Sweet 1 kg" data-price="5.99">
-<a href="https://castline-europe.vercel.app/product/feeder-groundbait-sweet-1-kg/"><img src="https://castline-europe.vercel.app/images/ZWF1DVAXXLY.jpg" alt="Feeder Groundbait Sweet 1 kg" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/feeder-groundbait-sweet-1-kg/"><img src="https://castline-europe.vercel.app/images/uJ8VncOtwyU.jpg" alt="Feeder Groundbait Sweet 1 kg" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/feeder-groundbait-sweet-1-kg/">Feeder Groundbait Sweet 1 kg</a><p>Sweet feeder groundbait; 1 kg; binds for cage and method feeders</p>
 <p class="price" data-eur="5.99">€5,99</p>
 <button class="button" data-add="feeder-groundbait-sweet-1-kg" data-name="Feeder Groundbait Sweet 1 kg" data-price="5.99">Add to cart</button>
 <button class="button alt" data-wish="feeder-groundbait-sweet-1-kg">♡ Wishlist</button></div></div><div class="card" data-cat="fishing-bait" data-name="Method Groundbait Sweet 1 kg" data-price="5.99">
-<a href="https://castline-europe.vercel.app/product/method-groundbait-sweet-1-kg/"><img src="https://castline-europe.vercel.app/images/nplwSG3SFnw.jpg" alt="Method Groundbait Sweet 1 kg" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/method-groundbait-sweet-1-kg/"><img src="https://castline-europe.vercel.app/images/YWMAhifNtIE.jpg" alt="Method Groundbait Sweet 1 kg" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/method-groundbait-sweet-1-kg/">Method Groundbait Sweet 1 kg</a><p>Sweet method groundbait; 1 kg; binds for cage and method feeders</p>
 <p class="price" data-eur="5.99">€5,99</p>
 <button class="button" data-add="method-groundbait-sweet-1-kg" data-name="Method Groundbait Sweet 1 kg" data-price="5.99">Add to cart</button>
 <button class="button alt" data-wish="method-groundbait-sweet-1-kg">♡ Wishlist</button></div></div><div class="card" data-cat="fishing-bait" data-name="Carp Groundbait Sweet 1 kg" data-price="5.99">
-<a href="https://castline-europe.vercel.app/product/carp-groundbait-sweet-1-kg/"><img src="https://castline-europe.vercel.app/images/CiYaInyTvwU.jpg" alt="Carp Groundbait Sweet 1 kg" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/carp-groundbait-sweet-1-kg/"><img src="https://castline-europe.vercel.app/images/3nalUfmyG-s.jpg" alt="Carp Groundbait Sweet 1 kg" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/carp-groundbait-sweet-1-kg/">Carp Groundbait Sweet 1 kg</a><p>Sweet carp groundbait; 1 kg; binds for cage and method feeders</p>
 <p class="price" data-eur="5.99">€5,99</p>
 <button class="button" data-add="carp-groundbait-sweet-1-kg" data-name="Carp Groundbait Sweet 1 kg" data-price="5.99">Add to cart</button>
 <button class="button alt" data-wish="carp-groundbait-sweet-1-kg">♡ Wishlist</button></div></div><div class="card" data-cat="fishing-bait" data-name="Bream Groundbait Sweet 1 kg" data-price="5.99">
-<a href="https://castline-europe.vercel.app/product/bream-groundbait-sweet-1-kg/"><img src="https://castline-europe.vercel.app/images/GMGPFGV5qvY.jpg" alt="Bream Groundbait Sweet 1 kg" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/bream-groundbait-sweet-1-kg/"><img src="https://castline-europe.vercel.app/images/xj-s70L4rrY.jpg" alt="Bream Groundbait Sweet 1 kg" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/bream-groundbait-sweet-1-kg/">Bream Groundbait Sweet 1 kg</a><p>Sweet bream groundbait; 1 kg; binds for cage and method feeders</p>
 <p class="price" data-eur="5.99">€5,99</p>
 <button class="button" data-add="bream-groundbait-sweet-1-kg" data-name="Bream Groundbait Sweet 1 kg" data-price="5.99">Add to cart</button>
 <button class="button alt" data-wish="bream-groundbait-sweet-1-kg">♡ Wishlist</button></div></div><div class="card" data-cat="fishing-bait" data-name="Roach Groundbait Sweet 1 kg" data-price="5.99">
-<a href="https://castline-europe.vercel.app/product/roach-groundbait-sweet-1-kg/"><img src="https://castline-europe.vercel.app/images/HJhGcU_IbsQ.jpg" alt="Roach Groundbait Sweet 1 kg" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/roach-groundbait-sweet-1-kg/"><img src="https://castline-europe.vercel.app/images/ucTF1s-DMNo.jpg" alt="Roach Groundbait Sweet 1 kg" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/roach-groundbait-sweet-1-kg/">Roach Groundbait Sweet 1 kg</a><p>Sweet roach groundbait; 1 kg; binds for cage and method feeders</p>
 <p class="price" data-eur="5.99">€5,99</p>
 <button class="button" data-add="roach-groundbait-sweet-1-kg" data-name="Roach Groundbait Sweet 1 kg" data-price="5.99">Add to cart</button>
 <button class="button alt" data-wish="roach-groundbait-sweet-1-kg">♡ Wishlist</button></div></div><div class="card" data-cat="fishing-bait" data-name="Dark Groundbait Sweet 1 kg" data-price="5.99">
-<a href="https://castline-europe.vercel.app/product/dark-groundbait-sweet-1-kg/"><img src="https://castline-europe.vercel.app/images/UivGzIDhVyw.jpg" alt="Dark Groundbait Sweet 1 kg" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/dark-groundbait-sweet-1-kg/"><img src="https://castline-europe.vercel.app/images/ZWF1DVAXXLY.jpg" alt="Dark Groundbait Sweet 1 kg" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/dark-groundbait-sweet-1-kg/">Dark Groundbait Sweet 1 kg</a><p>Sweet dark groundbait; 1 kg; binds for cage and method feeders</p>
 <p class="price" data-eur="5.99">€5,99</p>
 <button class="button" data-add="dark-groundbait-sweet-1-kg" data-name="Dark Groundbait Sweet 1 kg" data-price="5.99">Add to cart</button>
 <button class="button alt" data-wish="dark-groundbait-sweet-1-kg">♡ Wishlist</button></div></div><div class="card" data-cat="fishing-bait" data-name="Sweet Groundbait Sweet 1 kg" data-price="5.99">
-<a href="https://castline-europe.vercel.app/product/sweet-groundbait-sweet-1-kg/"><img src="https://castline-europe.vercel.app/images/PTWiAcYnkWw.jpg" alt="Sweet Groundbait Sweet 1 kg" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/sweet-groundbait-sweet-1-kg/"><img src="https://castline-europe.vercel.app/images/nplwSG3SFnw.jpg" alt="Sweet Groundbait Sweet 1 kg" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/sweet-groundbait-sweet-1-kg/">Sweet Groundbait Sweet 1 kg</a><p>Sweet sweet groundbait; 1 kg; binds for cage and method feeders</p>
 <p class="price" data-eur="5.99">€5,99</p>
 <button class="button" data-add="sweet-groundbait-sweet-1-kg" data-name="Sweet Groundbait Sweet 1 kg" data-price="5.99">Add to cart</button>
 <button class="button alt" data-wish="sweet-groundbait-sweet-1-kg">♡ Wishlist</button></div></div><div class="card" data-cat="fishing-bait" data-name="Fishmeal Groundbait Sweet 1 kg" data-price="5.99">
-<a href="https://castline-europe.vercel.app/product/fishmeal-groundbait-sweet-1-kg/"><img src="https://castline-europe.vercel.app/images/ZGRB8TMT6zQ.jpg" alt="Fishmeal Groundbait Sweet 1 kg" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/fishmeal-groundbait-sweet-1-kg/"><img src="https://castline-europe.vercel.app/images/CiYaInyTvwU.jpg" alt="Fishmeal Groundbait Sweet 1 kg" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/fishmeal-groundbait-sweet-1-kg/">Fishmeal Groundbait Sweet 1 kg</a><p>Sweet fishmeal groundbait; 1 kg; binds for cage and method feeders</p>
 <p class="price" data-eur="5.99">€5,99</p>
 <button class="button" data-add="fishmeal-groundbait-sweet-1-kg" data-name="Fishmeal Groundbait Sweet 1 kg" data-price="5.99">Add to cart</button>
 <button class="button alt" data-wish="fishmeal-groundbait-sweet-1-kg">♡ Wishlist</button></div></div><div class="card" data-cat="fishing-bait" data-name="Feeder Groundbait Krill 1 kg" data-price="5.99">
-<a href="https://castline-europe.vercel.app/product/feeder-groundbait-krill-1-kg/"><img src="https://castline-europe.vercel.app/images/w6Jo2kstu5M.jpg" alt="Feeder Groundbait Krill 1 kg" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/feeder-groundbait-krill-1-kg/"><img src="https://castline-europe.vercel.app/images/GMGPFGV5qvY.jpg" alt="Feeder Groundbait Krill 1 kg" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/feeder-groundbait-krill-1-kg/">Feeder Groundbait Krill 1 kg</a><p>Krill feeder groundbait; 1 kg; binds for cage and method feeders</p>
 <p class="price" data-eur="5.99">€5,99</p>
 <button class="button" data-add="feeder-groundbait-krill-1-kg" data-name="Feeder Groundbait Krill 1 kg" data-price="5.99">Add to cart</button>
 <button class="button alt" data-wish="feeder-groundbait-krill-1-kg">♡ Wishlist</button></div></div><div class="card" data-cat="fishing-bait" data-name="Method Groundbait Krill 1 kg" data-price="5.99">
-<a href="https://castline-europe.vercel.app/product/method-groundbait-krill-1-kg/"><img src="https://castline-europe.vercel.app/images/jxAoXBqwbAI.jpg" alt="Method Groundbait Krill 1 kg" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/method-groundbait-krill-1-kg/"><img src="https://castline-europe.vercel.app/images/HJhGcU_IbsQ.jpg" alt="Method Groundbait Krill 1 kg" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/method-groundbait-krill-1-kg/">Method Groundbait Krill 1 kg</a><p>Krill method groundbait; 1 kg; binds for cage and method feeders</p>
 <p class="price" data-eur="5.99">€5,99</p>
 <button class="button" data-add="method-groundbait-krill-1-kg" data-name="Method Groundbait Krill 1 kg" data-price="5.99">Add to cart</button>
 <button class="button alt" data-wish="method-groundbait-krill-1-kg">♡ Wishlist</button></div></div><div class="card" data-cat="fishing-bait" data-name="Carp Groundbait Krill 1 kg" data-price="5.99">
-<a href="https://castline-europe.vercel.app/product/carp-groundbait-krill-1-kg/"><img src="https://castline-europe.vercel.app/images/86gwJv3rd-M.jpg" alt="Carp Groundbait Krill 1 kg" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/carp-groundbait-krill-1-kg/"><img src="https://castline-europe.vercel.app/images/UivGzIDhVyw.jpg" alt="Carp Groundbait Krill 1 kg" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/carp-groundbait-krill-1-kg/">Carp Groundbait Krill 1 kg</a><p>Krill carp groundbait; 1 kg; binds for cage and method feeders</p>
 <p class="price" data-eur="5.99">€5,99</p>
 <button class="button" data-add="carp-groundbait-krill-1-kg" data-name="Carp Groundbait Krill 1 kg" data-price="5.99">Add to cart</button>
 <button class="button alt" data-wish="carp-groundbait-krill-1-kg">♡ Wishlist</button></div></div><div class="card" data-cat="fishing-bait" data-name="Bream Groundbait Krill 1 kg" data-price="5.99">
-<a href="https://castline-europe.vercel.app/product/bream-groundbait-krill-1-kg/"><img src="https://castline-europe.vercel.app/images/MhcWRAtSsro.jpg" alt="Bream Groundbait Krill 1 kg" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/bream-groundbait-krill-1-kg/"><img src="https://castline-europe.vercel.app/images/PTWiAcYnkWw.jpg" alt="Bream Groundbait Krill 1 kg" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/bream-groundbait-krill-1-kg/">Bream Groundbait Krill 1 kg</a><p>Krill bream groundbait; 1 kg; binds for cage and method feeders</p>
 <p class="price" data-eur="5.99">€5,99</p>
 <button class="button" data-add="bream-groundbait-krill-1-kg" data-name="Bream Groundbait Krill 1 kg" data-price="5.99">Add to cart</button>
 <button class="button alt" data-wish="bream-groundbait-krill-1-kg">♡ Wishlist</button></div></div><div class="card" data-cat="fishing-bait" data-name="Roach Groundbait Krill 1 kg" data-price="5.99">
-<a href="https://castline-europe.vercel.app/product/roach-groundbait-krill-1-kg/"><img src="https://castline-europe.vercel.app/images/6xpD1s4tymA.jpg" alt="Roach Groundbait Krill 1 kg" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/roach-groundbait-krill-1-kg/"><img src="https://castline-europe.vercel.app/images/ZGRB8TMT6zQ.jpg" alt="Roach Groundbait Krill 1 kg" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/roach-groundbait-krill-1-kg/">Roach Groundbait Krill 1 kg</a><p>Krill roach groundbait; 1 kg; binds for cage and method feeders</p>
 <p class="price" data-eur="5.99">€5,99</p>
 <button class="button" data-add="roach-groundbait-krill-1-kg" data-name="Roach Groundbait Krill 1 kg" data-price="5.99">Add to cart</button>
 <button class="button alt" data-wish="roach-groundbait-krill-1-kg">♡ Wishlist</button></div></div><div class="card" data-cat="fishing-bait" data-name="Dark Groundbait Krill 1 kg" data-price="5.99">
-<a href="https://castline-europe.vercel.app/product/dark-groundbait-krill-1-kg/"><img src="https://castline-europe.vercel.app/images/Hvi8q5OwXII.jpg" alt="Dark Groundbait Krill 1 kg" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/dark-groundbait-krill-1-kg/"><img src="https://castline-europe.vercel.app/images/w6Jo2kstu5M.jpg" alt="Dark Groundbait Krill 1 kg" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/dark-groundbait-krill-1-kg/">Dark Groundbait Krill 1 kg</a><p>Krill dark groundbait; 1 kg; binds for cage and method feeders</p>
 <p class="price" data-eur="5.99">€5,99</p>
 <button class="button" data-add="dark-groundbait-krill-1-kg" data-name="Dark Groundbait Krill 1 kg" data-price="5.99">Add to cart</button>
 <button class="button alt" data-wish="dark-groundbait-krill-1-kg">♡ Wishlist</button></div></div><div class="card" data-cat="fishing-bait" data-name="Sweet Groundbait Krill 1 kg" data-price="5.99">
-<a href="https://castline-europe.vercel.app/product/sweet-groundbait-krill-1-kg/"><img src="https://castline-europe.vercel.app/images/nULZ_Ck-EwY.jpg" alt="Sweet Groundbait Krill 1 kg" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/sweet-groundbait-krill-1-kg/"><img src="https://castline-europe.vercel.app/images/jxAoXBqwbAI.jpg" alt="Sweet Groundbait Krill 1 kg" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/sweet-groundbait-krill-1-kg/">Sweet Groundbait Krill 1 kg</a><p>Krill sweet groundbait; 1 kg; binds for cage and method feeders</p>
 <p class="price" data-eur="5.99">€5,99</p>
 <button class="button" data-add="sweet-groundbait-krill-1-kg" data-name="Sweet Groundbait Krill 1 kg" data-price="5.99">Add to cart</button>
 <button class="button alt" data-wish="sweet-groundbait-krill-1-kg">♡ Wishlist</button></div></div><div class="card" data-cat="fishing-bait" data-name="Fishmeal Groundbait Krill 1 kg" data-price="5.99">
-<a href="https://castline-europe.vercel.app/product/fishmeal-groundbait-krill-1-kg/"><img src="https://castline-europe.vercel.app/images/Gl1jwLrvl8A.jpg" alt="Fishmeal Groundbait Krill 1 kg" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/fishmeal-groundbait-krill-1-kg/"><img src="https://castline-europe.vercel.app/images/86gwJv3rd-M.jpg" alt="Fishmeal Groundbait Krill 1 kg" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/fishmeal-groundbait-krill-1-kg/">Fishmeal Groundbait Krill 1 kg</a><p>Krill fishmeal groundbait; 1 kg; binds for cage and method feeders</p>
 <p class="price" data-eur="5.99">€5,99</p>
 <button class="button" data-add="fishmeal-groundbait-krill-1-kg" data-name="Fishmeal Groundbait Krill 1 kg" data-price="5.99">Add to cart</button>
@@ -164,13 +167,15 @@ document.querySelectorAll('[data-add]').forEach(b=>b.addEventListener('click',()
 document.querySelectorAll('[data-wish]').forEach(b=>b.addEventListener('click',()=>{let w=get(WISH,[]);w=w.includes(b.dataset.wish)?w.filter(x=>x!==b.dataset.wish):[...w,b.dataset.wish];set(WISH,w);counts();b.textContent=w.includes(b.dataset.wish)?'♥ Saved':'♡ Wishlist';}));
 counts();
 const grid=document.querySelector('.shop-grid');
-function applyShop(){if(!grid)return;const q=(document.querySelector('#q')?.value||'').toLowerCase();const f=document.querySelector('.chip.on')?.dataset.filter||'all';
- grid.querySelectorAll('.card').forEach(card=>{card.style.display=((f==='all'||card.dataset.cat===f)&&card.dataset.name.toLowerCase().includes(q))?'':'none';});
+const params=new URLSearchParams(location.search);const q0=params.get('q');const qInput=document.querySelector('#q');if(q0&&qInput)qInput.value=q0;
+function applyShop(){if(!grid)return;const q=(document.querySelector('#q')?.value||'').toLowerCase();const f=document.querySelector('.chip.on')?.dataset.filter||'all';let visible=0;
+ grid.querySelectorAll('.card').forEach(card=>{const show=((f==='all'||card.dataset.cat===f)&&card.dataset.name.toLowerCase().includes(q));card.style.display=show?'':'none';if(show)visible++;});
+ const rc=document.querySelector('#result-count');if(rc)rc.textContent=visible+' product'+(visible===1?'':'s')+' found';
  const s=document.querySelector('#sort')?.value;const cards=[...grid.querySelectorAll('.card')];
  if(s==='low')cards.sort((a,b)=>a.dataset.price-b.dataset.price);if(s==='high')cards.sort((a,b)=>b.dataset.price-a.dataset.price);if(s==='name')cards.sort((a,b)=>a.dataset.name.localeCompare(b.dataset.name));
  cards.forEach(c=>grid.appendChild(c));}
 document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');applyShop();}));
-document.querySelector('#q')?.addEventListener('input',applyShop);document.querySelector('#sort')?.addEventListener('change',applyShop);
+document.querySelector('#q')?.addEventListener('input',applyShop);document.querySelector('#q')?.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();applyShop();}});document.querySelector('#search-btn')?.addEventListener('click',applyShop);document.querySelector('#sort')?.addEventListener('change',applyShop);applyShop();
 const cartBox=document.querySelector('#cart-box');
 if(cartBox){function render(){const c=get(CART,[]);if(!c.length){cartBox.innerHTML='<p>Your cart is empty.</p>';return;}let t=0;
  cartBox.innerHTML=c.map((i,x)=>{t+=i.price*i.qty;return `<div class="card" style="margin-bottom:1rem"><div><a class="name" href="/product/${i.slug}/">${i.name}</a><p class="price">${money(i.price*i.qty)}</p><p>Qty <button data-dec="${x}">−</button> ${i.qty} <button data-inc="${x}">+</button> <button data-del="${x}">Remove</button></p></div></div>`;}).join('')+`<h2>Total: ${money(t)}</h2><p>Delivery and taxes are confirmed at checkout before payment.</p>`;

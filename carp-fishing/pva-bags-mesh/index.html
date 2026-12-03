@@ -8,7 +8,10 @@
 *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.5}
 .bar{background:var(--gold);text-align:center;padding:.4rem;font-size:.9rem;font-weight:bold}
 header{background:var(--green);color:#fff;position:sticky;top:0;z-index:50}
-.hbar{display:flex;align-items:center;justify-content:space-between;max-width:1240px;margin:auto;padding:.7rem 1rem;gap:.6rem}
+.hbar{display:flex;align-items:center;justify-content:space-between;max-width:1240px;margin:auto;padding:.7rem 1rem;gap:.6rem;flex-wrap:wrap}
+.hsearch{display:flex;gap:.4rem;flex:1 1 280px;max-width:520px}.hsearch input{margin:0;background:#fff}.hsearch button{background:var(--gold);border:none;border-radius:8px;padding:.6rem 1rem;font-weight:bold;cursor:pointer;color:#173d2c}
+.searchbar{display:flex;gap:.5rem;max-width:680px;margin:1rem auto 0}.searchbar input{margin:0;background:#fff}.searchbar .button{white-space:nowrap}
+.shop-search{display:flex;gap:.5rem;align-items:flex-start}.shop-search input{margin-top:.3rem}.shop-search .button{margin-top:.3rem;white-space:nowrap}
 .brand{color:#fff;text-decoration:none;font-size:1.3rem;font-weight:bold;letter-spacing:.5px}
 .burger{background:none;border:2px solid #fff;color:#fff;border-radius:8px;font-size:1.2rem;padding:.1rem .55rem;cursor:pointer}
 nav{display:none;flex-direction:column;padding:0 1rem 1rem;max-width:1240px;margin:auto}nav.open{display:flex}
@@ -42,8 +45,8 @@ input,textarea,select{width:100%;padding:.6rem;margin:.3rem 0 .9rem;border:1px s
 h1{font-size:1.8rem}h1,h2,p,td{overflow-wrap:anywhere}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Castline Europe", "url": "https://castline-europe.vercel.app"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://castline-europe.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Carp Fishing", "item": "https://castline-europe.vercel.app/carp-fishing/"}, {"@type": "ListItem", "position": 3, "name": "PVA Bags & Mesh", "item": "https://castline-europe.vercel.app/carp-fishing/pva-bags-mesh/"}]}</script></head><body data-slug="">
 <div class="bar">Specialist fishing bait &amp; tackle for Europe · Prices in EUR · GBP available</div>
-<header><div class="hbar"><a class="brand" href="https://castline-europe.vercel.app/">🎣 Castline Europe</a><span><button class="button alt" data-cur="EUR">EUR</button> <button class="button alt" data-cur="GBP">GBP</button> <a href="https://castline-europe.vercel.app/wishlist/" style="color:#fff;text-decoration:none">♥ <span class="wish-count">0</span></a> <a href="https://castline-europe.vercel.app/cart/" style="color:#fff;text-decoration:none">Cart (<span class="cart-count">0</span>)</a> <button class="burger" aria-label="Menu">☰</button></span></div><nav>
-<a href="https://castline-europe.vercel.app/">Home</a><a href="https://castline-europe.vercel.app/shop/">Shop all</a><a href="https://castline-europe.vercel.app/fishing-bait/">Fishing Bait</a><a href="https://castline-europe.vercel.app/fishing-lures/">Fishing Lures</a><a href="https://castline-europe.vercel.app/carp-fishing/">Carp Fishing</a><a href="https://castline-europe.vercel.app/fishing-tackle/">Fishing Tackle</a><a href="https://castline-europe.vercel.app/fishing-accessories/">Fishing Accessories</a><a href="https://castline-europe.vercel.app/rods-reels/">Rods & Reels</a>
+<header><div class="hbar"><a class="brand" href="https://castline-europe.vercel.app/">🎣 Castline Europe</a><form class="hsearch" action="https://castline-europe.vercel.app/shop/" method="get" role="search"><input name="q" type="search" placeholder="Search boilies, lures, rods, bait boats…" aria-label="Search products"><button type="submit">Search</button></form><span><button class="button alt" data-cur="EUR">EUR</button> <button class="button alt" data-cur="GBP">GBP</button> <a href="https://castline-europe.vercel.app/wishlist/" style="color:#fff;text-decoration:none">♥ <span class="wish-count">0</span></a> <a href="https://castline-europe.vercel.app/cart/" style="color:#fff;text-decoration:none">Cart (<span class="cart-count">0</span>)</a> <button class="burger" aria-label="Menu">☰</button></span></div><nav>
+<a href="https://castline-europe.vercel.app/">Home</a><a href="https://castline-europe.vercel.app/shop/">Shop all</a><a href="https://castline-europe.vercel.app/fishing-bait/">Fishing Bait</a><a href="https://castline-europe.vercel.app/fishing-lures/">Fishing Lures</a><a href="https://castline-europe.vercel.app/carp-fishing/">Carp Fishing</a><a href="https://castline-europe.vercel.app/fishing-tackle/">Fishing Tackle</a><a href="https://castline-europe.vercel.app/fishing-accessories/">Fishing Accessories</a><a href="https://castline-europe.vercel.app/rods-reels/">Rods & Reels</a><a href="https://castline-europe.vercel.app/premium-electric/">Premium Electric</a><a href="https://castline-europe.vercel.app/fly-fishing/">Fly Fishing</a><a href="https://castline-europe.vercel.app/sea-fishing/">Sea Fishing</a><a href="https://castline-europe.vercel.app/ice-fishing/">Ice Fishing</a><a href="https://castline-europe.vercel.app/fishing-clothing/">Fishing Clothing</a><a href="https://castline-europe.vercel.app/boats-kayaks/">Boats & Kayaks</a>
 <a href="https://castline-europe.vercel.app/blog/">Fishing guides</a><a href="https://castline-europe.vercel.app/shipping/">Delivery</a><a href="https://castline-europe.vercel.app/faq/">FAQ</a><a href="https://castline-europe.vercel.app/contact/">Contact</a></nav></header>
 <main><p class='crumbs'><a href='https://castline-europe.vercel.app/'>Home</a> › <a href='https://castline-europe.vercel.app/carp-fishing/'>Carp Fishing</a> › PVA Bags & Mesh</p><h1>PVA Bags & Mesh</h1><p>Solid PVA bags and mesh refills for accurate baiting.</p><div class='grid'><div class="card" data-cat="carp-fishing" data-name="PVA Bags Solid" data-price="4.99">
 <a href="https://castline-europe.vercel.app/product/pva-bags-solid/"><img src="https://castline-europe.vercel.app/images/PPfMBZX_PaA.jpg" alt="PVA Bags Solid" loading="lazy"></a>
@@ -56,47 +59,47 @@ h1{font-size:1.8rem}h1,h2,p,td{overflow-wrap:anywhere}
 <p class="price" data-eur="5.49">€5,49</p>
 <button class="button" data-add="pva-mesh-refill-25-mm" data-name="PVA Mesh Refill 25 mm" data-price="5.49">Add to cart</button>
 <button class="button alt" data-wish="pva-mesh-refill-25-mm">♡ Wishlist</button></div></div><div class="card" data-cat="carp-fishing" data-name="PVA Mesh 37 mm" data-price="5.99">
-<a href="https://castline-europe.vercel.app/product/pva-mesh-37-mm/"><img src="https://castline-europe.vercel.app/images/ucTF1s-DMNo.jpg" alt="PVA Mesh 37 mm" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/pva-mesh-37-mm/"><img src="https://castline-europe.vercel.app/images/PPfMBZX_PaA.jpg" alt="PVA Mesh 37 mm" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/pva-mesh-37-mm/">PVA Mesh 37 mm</a><p>Wide mesh for spod mixes</p>
 <p class="price" data-eur="5.99">€5,99</p>
 <button class="button" data-add="pva-mesh-37-mm" data-name="PVA Mesh 37 mm" data-price="5.99">Add to cart</button>
 <button class="button alt" data-wish="pva-mesh-37-mm">♡ Wishlist</button></div></div><div class="card" data-cat="carp-fishing" data-name="PVA Bags Solid 60 × 100 mm" data-price="4.49">
-<a href="https://castline-europe.vercel.app/product/pva-bags-solid-60-100-mm/"><img src="https://castline-europe.vercel.app/images/YWMAhifNtIE.jpg" alt="PVA Bags Solid 60 × 100 mm" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/pva-bags-solid-60-100-mm/"><img src="https://castline-europe.vercel.app/images/lj68Swk5Tgo.jpg" alt="PVA Bags Solid 60 × 100 mm" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/pva-bags-solid-60-100-mm/">PVA Bags Solid 60 × 100 mm</a><p>PVA Bags Solid; 60 × 100 mm; fast-melt PVA for accurate baiting</p>
 <p class="price" data-eur="4.49">€4,49</p>
 <button class="button" data-add="pva-bags-solid-60-100-mm" data-name="PVA Bags Solid 60 × 100 mm" data-price="4.49">Add to cart</button>
 <button class="button alt" data-wish="pva-bags-solid-60-100-mm">♡ Wishlist</button></div></div><div class="card" data-cat="carp-fishing" data-name="PVA Bags Perforated 60 × 100 mm" data-price="4.49">
-<a href="https://castline-europe.vercel.app/product/pva-bags-perforated-60-100-mm/"><img src="https://castline-europe.vercel.app/images/3nalUfmyG-s.jpg" alt="PVA Bags Perforated 60 × 100 mm" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/pva-bags-perforated-60-100-mm/"><img src="https://castline-europe.vercel.app/images/VBi_S5K9dsM.jpg" alt="PVA Bags Perforated 60 × 100 mm" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/pva-bags-perforated-60-100-mm/">PVA Bags Perforated 60 × 100 mm</a><p>PVA Bags Perforated; 60 × 100 mm; fast-melt PVA for accurate baiting</p>
 <p class="price" data-eur="4.49">€4,49</p>
 <button class="button" data-add="pva-bags-perforated-60-100-mm" data-name="PVA Bags Perforated 60 × 100 mm" data-price="4.49">Add to cart</button>
 <button class="button alt" data-wish="pva-bags-perforated-60-100-mm">♡ Wishlist</button></div></div><div class="card" data-cat="carp-fishing" data-name="PVA Mesh Refill 60 × 100 mm" data-price="4.49">
-<a href="https://castline-europe.vercel.app/product/pva-mesh-refill-60-100-mm/"><img src="https://castline-europe.vercel.app/images/xj-s70L4rrY.jpg" alt="PVA Mesh Refill 60 × 100 mm" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/pva-mesh-refill-60-100-mm/"><img src="https://castline-europe.vercel.app/images/e01rpY7XBV0.jpg" alt="PVA Mesh Refill 60 × 100 mm" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/pva-mesh-refill-60-100-mm/">PVA Mesh Refill 60 × 100 mm</a><p>PVA Mesh Refill; 60 × 100 mm; fast-melt PVA for accurate baiting</p>
 <p class="price" data-eur="4.49">€4,49</p>
 <button class="button" data-add="pva-mesh-refill-60-100-mm" data-name="PVA Mesh Refill 60 × 100 mm" data-price="4.49">Add to cart</button>
 <button class="button alt" data-wish="pva-mesh-refill-60-100-mm">♡ Wishlist</button></div></div><div class="card" data-cat="carp-fishing" data-name="PVA Funnel Web Kit 60 × 100 mm" data-price="4.49">
-<a href="https://castline-europe.vercel.app/product/pva-funnel-web-kit-60-100-mm/"><img src="https://castline-europe.vercel.app/images/ucTF1s-DMNo.jpg" alt="PVA Funnel Web Kit 60 × 100 mm" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/pva-funnel-web-kit-60-100-mm/"><img src="https://castline-europe.vercel.app/images/PPfMBZX_PaA.jpg" alt="PVA Funnel Web Kit 60 × 100 mm" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/pva-funnel-web-kit-60-100-mm/">PVA Funnel Web Kit 60 × 100 mm</a><p>PVA Funnel Web Kit; 60 × 100 mm; fast-melt PVA for accurate baiting</p>
 <p class="price" data-eur="4.49">€4,49</p>
 <button class="button" data-add="pva-funnel-web-kit-60-100-mm" data-name="PVA Funnel Web Kit 60 × 100 mm" data-price="4.49">Add to cart</button>
 <button class="button alt" data-wish="pva-funnel-web-kit-60-100-mm">♡ Wishlist</button></div></div><div class="card" data-cat="carp-fishing" data-name="PVA Tape 60 × 100 mm" data-price="4.49">
-<a href="https://castline-europe.vercel.app/product/pva-tape-60-100-mm/"><img src="https://castline-europe.vercel.app/images/ZWF1DVAXXLY.jpg" alt="PVA Tape 60 × 100 mm" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/pva-tape-60-100-mm/"><img src="https://castline-europe.vercel.app/images/uJ8VncOtwyU.jpg" alt="PVA Tape 60 × 100 mm" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/pva-tape-60-100-mm/">PVA Tape 60 × 100 mm</a><p>PVA Tape; 60 × 100 mm; fast-melt PVA for accurate baiting</p>
 <p class="price" data-eur="4.49">€4,49</p>
 <button class="button" data-add="pva-tape-60-100-mm" data-name="PVA Tape 60 × 100 mm" data-price="4.49">Add to cart</button>
 <button class="button alt" data-wish="pva-tape-60-100-mm">♡ Wishlist</button></div></div><div class="card" data-cat="carp-fishing" data-name="PVA String 60 × 100 mm" data-price="4.49">
-<a href="https://castline-europe.vercel.app/product/pva-string-60-100-mm/"><img src="https://castline-europe.vercel.app/images/nplwSG3SFnw.jpg" alt="PVA String 60 × 100 mm" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/pva-string-60-100-mm/"><img src="https://castline-europe.vercel.app/images/YWMAhifNtIE.jpg" alt="PVA String 60 × 100 mm" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/pva-string-60-100-mm/">PVA String 60 × 100 mm</a><p>PVA String; 60 × 100 mm; fast-melt PVA for accurate baiting</p>
 <p class="price" data-eur="4.49">€4,49</p>
 <button class="button" data-add="pva-string-60-100-mm" data-name="PVA String 60 × 100 mm" data-price="4.49">Add to cart</button>
 <button class="button alt" data-wish="pva-string-60-100-mm">♡ Wishlist</button></div></div><div class="card" data-cat="carp-fishing" data-name="PVA Bags Solid 70 × 110 mm" data-price="4.89">
-<a href="https://castline-europe.vercel.app/product/pva-bags-solid-70-110-mm/"><img src="https://castline-europe.vercel.app/images/CiYaInyTvwU.jpg" alt="PVA Bags Solid 70 × 110 mm" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/pva-bags-solid-70-110-mm/"><img src="https://castline-europe.vercel.app/images/3nalUfmyG-s.jpg" alt="PVA Bags Solid 70 × 110 mm" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/pva-bags-solid-70-110-mm/">PVA Bags Solid 70 × 110 mm</a><p>PVA Bags Solid; 70 × 110 mm; fast-melt PVA for accurate baiting</p>
 <p class="price" data-eur="4.89">€4,89</p>
 <button class="button" data-add="pva-bags-solid-70-110-mm" data-name="PVA Bags Solid 70 × 110 mm" data-price="4.89">Add to cart</button>
 <button class="button alt" data-wish="pva-bags-solid-70-110-mm">♡ Wishlist</button></div></div><div class="card" data-cat="carp-fishing" data-name="PVA Bags Perforated 70 × 110 mm" data-price="4.89">
-<a href="https://castline-europe.vercel.app/product/pva-bags-perforated-70-110-mm/"><img src="https://castline-europe.vercel.app/images/GMGPFGV5qvY.jpg" alt="PVA Bags Perforated 70 × 110 mm" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/pva-bags-perforated-70-110-mm/"><img src="https://castline-europe.vercel.app/images/xj-s70L4rrY.jpg" alt="PVA Bags Perforated 70 × 110 mm" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/pva-bags-perforated-70-110-mm/">PVA Bags Perforated 70 × 110 mm</a><p>PVA Bags Perforated; 70 × 110 mm; fast-melt PVA for accurate baiting</p>
 <p class="price" data-eur="4.89">€4,89</p>
 <button class="button" data-add="pva-bags-perforated-70-110-mm" data-name="PVA Bags Perforated 70 × 110 mm" data-price="4.89">Add to cart</button>
@@ -119,13 +122,15 @@ document.querySelectorAll('[data-add]').forEach(b=>b.addEventListener('click',()
 document.querySelectorAll('[data-wish]').forEach(b=>b.addEventListener('click',()=>{let w=get(WISH,[]);w=w.includes(b.dataset.wish)?w.filter(x=>x!==b.dataset.wish):[...w,b.dataset.wish];set(WISH,w);counts();b.textContent=w.includes(b.dataset.wish)?'♥ Saved':'♡ Wishlist';}));
 counts();
 const grid=document.querySelector('.shop-grid');
-function applyShop(){if(!grid)return;const q=(document.querySelector('#q')?.value||'').toLowerCase();const f=document.querySelector('.chip.on')?.dataset.filter||'all';
- grid.querySelectorAll('.card').forEach(card=>{card.style.display=((f==='all'||card.dataset.cat===f)&&card.dataset.name.toLowerCase().includes(q))?'':'none';});
+const params=new URLSearchParams(location.search);const q0=params.get('q');const qInput=document.querySelector('#q');if(q0&&qInput)qInput.value=q0;
+function applyShop(){if(!grid)return;const q=(document.querySelector('#q')?.value||'').toLowerCase();const f=document.querySelector('.chip.on')?.dataset.filter||'all';let visible=0;
+ grid.querySelectorAll('.card').forEach(card=>{const show=((f==='all'||card.dataset.cat===f)&&card.dataset.name.toLowerCase().includes(q));card.style.display=show?'':'none';if(show)visible++;});
+ const rc=document.querySelector('#result-count');if(rc)rc.textContent=visible+' product'+(visible===1?'':'s')+' found';
  const s=document.querySelector('#sort')?.value;const cards=[...grid.querySelectorAll('.card')];
  if(s==='low')cards.sort((a,b)=>a.dataset.price-b.dataset.price);if(s==='high')cards.sort((a,b)=>b.dataset.price-a.dataset.price);if(s==='name')cards.sort((a,b)=>a.dataset.name.localeCompare(b.dataset.name));
  cards.forEach(c=>grid.appendChild(c));}
 document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');applyShop();}));
-document.querySelector('#q')?.addEventListener('input',applyShop);document.querySelector('#sort')?.addEventListener('change',applyShop);
+document.querySelector('#q')?.addEventListener('input',applyShop);document.querySelector('#q')?.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();applyShop();}});document.querySelector('#search-btn')?.addEventListener('click',applyShop);document.querySelector('#sort')?.addEventListener('change',applyShop);applyShop();
 const cartBox=document.querySelector('#cart-box');
 if(cartBox){function render(){const c=get(CART,[]);if(!c.length){cartBox.innerHTML='<p>Your cart is empty.</p>';return;}let t=0;
  cartBox.innerHTML=c.map((i,x)=>{t+=i.price*i.qty;return `<div class="card" style="margin-bottom:1rem"><div><a class="name" href="/product/${i.slug}/">${i.name}</a><p class="price">${money(i.price*i.qty)}</p><p>Qty <button data-dec="${x}">−</button> ${i.qty} <button data-inc="${x}">+</button> <button data-del="${x}">Remove</button></p></div></div>`;}).join('')+`<h2>Total: ${money(t)}</h2><p>Delivery and taxes are confirmed at checkout before payment.</p>`;

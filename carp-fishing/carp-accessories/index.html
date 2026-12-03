@@ -8,7 +8,10 @@
 *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.5}
 .bar{background:var(--gold);text-align:center;padding:.4rem;font-size:.9rem;font-weight:bold}
 header{background:var(--green);color:#fff;position:sticky;top:0;z-index:50}
-.hbar{display:flex;align-items:center;justify-content:space-between;max-width:1240px;margin:auto;padding:.7rem 1rem;gap:.6rem}
+.hbar{display:flex;align-items:center;justify-content:space-between;max-width:1240px;margin:auto;padding:.7rem 1rem;gap:.6rem;flex-wrap:wrap}
+.hsearch{display:flex;gap:.4rem;flex:1 1 280px;max-width:520px}.hsearch input{margin:0;background:#fff}.hsearch button{background:var(--gold);border:none;border-radius:8px;padding:.6rem 1rem;font-weight:bold;cursor:pointer;color:#173d2c}
+.searchbar{display:flex;gap:.5rem;max-width:680px;margin:1rem auto 0}.searchbar input{margin:0;background:#fff}.searchbar .button{white-space:nowrap}
+.shop-search{display:flex;gap:.5rem;align-items:flex-start}.shop-search input{margin-top:.3rem}.shop-search .button{margin-top:.3rem;white-space:nowrap}
 .brand{color:#fff;text-decoration:none;font-size:1.3rem;font-weight:bold;letter-spacing:.5px}
 .burger{background:none;border:2px solid #fff;color:#fff;border-radius:8px;font-size:1.2rem;padding:.1rem .55rem;cursor:pointer}
 nav{display:none;flex-direction:column;padding:0 1rem 1rem;max-width:1240px;margin:auto}nav.open{display:flex}
@@ -42,8 +45,8 @@ input,textarea,select{width:100%;padding:.6rem;margin:.3rem 0 .9rem;border:1px s
 h1{font-size:1.8rem}h1,h2,p,td{overflow-wrap:anywhere}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Castline Europe", "url": "https://castline-europe.vercel.app"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://castline-europe.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Carp Fishing", "item": "https://castline-europe.vercel.app/carp-fishing/"}, {"@type": "ListItem", "position": 3, "name": "Carp Accessories", "item": "https://castline-europe.vercel.app/carp-fishing/carp-accessories/"}]}</script></head><body data-slug="">
 <div class="bar">Specialist fishing bait &amp; tackle for Europe · Prices in EUR · GBP available</div>
-<header><div class="hbar"><a class="brand" href="https://castline-europe.vercel.app/">🎣 Castline Europe</a><span><button class="button alt" data-cur="EUR">EUR</button> <button class="button alt" data-cur="GBP">GBP</button> <a href="https://castline-europe.vercel.app/wishlist/" style="color:#fff;text-decoration:none">♥ <span class="wish-count">0</span></a> <a href="https://castline-europe.vercel.app/cart/" style="color:#fff;text-decoration:none">Cart (<span class="cart-count">0</span>)</a> <button class="burger" aria-label="Menu">☰</button></span></div><nav>
-<a href="https://castline-europe.vercel.app/">Home</a><a href="https://castline-europe.vercel.app/shop/">Shop all</a><a href="https://castline-europe.vercel.app/fishing-bait/">Fishing Bait</a><a href="https://castline-europe.vercel.app/fishing-lures/">Fishing Lures</a><a href="https://castline-europe.vercel.app/carp-fishing/">Carp Fishing</a><a href="https://castline-europe.vercel.app/fishing-tackle/">Fishing Tackle</a><a href="https://castline-europe.vercel.app/fishing-accessories/">Fishing Accessories</a><a href="https://castline-europe.vercel.app/rods-reels/">Rods & Reels</a>
+<header><div class="hbar"><a class="brand" href="https://castline-europe.vercel.app/">🎣 Castline Europe</a><form class="hsearch" action="https://castline-europe.vercel.app/shop/" method="get" role="search"><input name="q" type="search" placeholder="Search boilies, lures, rods, bait boats…" aria-label="Search products"><button type="submit">Search</button></form><span><button class="button alt" data-cur="EUR">EUR</button> <button class="button alt" data-cur="GBP">GBP</button> <a href="https://castline-europe.vercel.app/wishlist/" style="color:#fff;text-decoration:none">♥ <span class="wish-count">0</span></a> <a href="https://castline-europe.vercel.app/cart/" style="color:#fff;text-decoration:none">Cart (<span class="cart-count">0</span>)</a> <button class="burger" aria-label="Menu">☰</button></span></div><nav>
+<a href="https://castline-europe.vercel.app/">Home</a><a href="https://castline-europe.vercel.app/shop/">Shop all</a><a href="https://castline-europe.vercel.app/fishing-bait/">Fishing Bait</a><a href="https://castline-europe.vercel.app/fishing-lures/">Fishing Lures</a><a href="https://castline-europe.vercel.app/carp-fishing/">Carp Fishing</a><a href="https://castline-europe.vercel.app/fishing-tackle/">Fishing Tackle</a><a href="https://castline-europe.vercel.app/fishing-accessories/">Fishing Accessories</a><a href="https://castline-europe.vercel.app/rods-reels/">Rods & Reels</a><a href="https://castline-europe.vercel.app/premium-electric/">Premium Electric</a><a href="https://castline-europe.vercel.app/fly-fishing/">Fly Fishing</a><a href="https://castline-europe.vercel.app/sea-fishing/">Sea Fishing</a><a href="https://castline-europe.vercel.app/ice-fishing/">Ice Fishing</a><a href="https://castline-europe.vercel.app/fishing-clothing/">Fishing Clothing</a><a href="https://castline-europe.vercel.app/boats-kayaks/">Boats & Kayaks</a>
 <a href="https://castline-europe.vercel.app/blog/">Fishing guides</a><a href="https://castline-europe.vercel.app/shipping/">Delivery</a><a href="https://castline-europe.vercel.app/faq/">FAQ</a><a href="https://castline-europe.vercel.app/contact/">Contact</a></nav></header>
 <main><p class='crumbs'><a href='https://castline-europe.vercel.app/'>Home</a> › <a href='https://castline-europe.vercel.app/carp-fishing/'>Carp Fishing</a> › Carp Accessories</p><h1>Carp Accessories</h1><p>Boilie stops, rig tools and small carp essentials.</p><div class='grid'><div class="card" data-cat="carp-fishing" data-name="Boilie Stops" data-price="2.99">
 <a href="https://castline-europe.vercel.app/product/boilie-stops/"><img src="https://castline-europe.vercel.app/images/YWMAhifNtIE.jpg" alt="Boilie Stops" loading="lazy"></a>
@@ -61,57 +64,57 @@ h1{font-size:1.8rem}h1,h2,p,td{overflow-wrap:anywhere}
 <p class="price" data-eur="3.49">€3,49</p>
 <button class="button" data-add="anti-tangle-sleeves" data-name="Anti-Tangle Sleeves" data-price="3.49">Add to cart</button>
 <button class="button alt" data-wish="anti-tangle-sleeves">♡ Wishlist</button></div></div><div class="card" data-cat="carp-fishing" data-name="Lead Clips &amp; Rubbers" data-price="3.99">
-<a href="https://castline-europe.vercel.app/product/lead-clips-rubbers/"><img src="https://castline-europe.vercel.app/images/ZWF1DVAXXLY.jpg" alt="Lead Clips &amp; Rubbers" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/lead-clips-rubbers/"><img src="https://castline-europe.vercel.app/images/uJ8VncOtwyU.jpg" alt="Lead Clips &amp; Rubbers" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/lead-clips-rubbers/">Lead Clips &amp; Rubbers</a><p>Lead clip system; quick change</p>
 <p class="price" data-eur="3.99">€3,99</p>
 <button class="button" data-add="lead-clips-rubbers" data-name="Lead Clips &amp; Rubbers" data-price="3.99">Add to cart</button>
 <button class="button alt" data-wish="lead-clips-rubbers">♡ Wishlist</button></div></div><div class="card" data-cat="carp-fishing" data-name="Boilie Stops Brown Dumbell" data-price="2.99">
-<a href="https://castline-europe.vercel.app/product/boilie-stops-brown-dumbell/"><img src="https://castline-europe.vercel.app/images/HJhGcU_IbsQ.jpg" alt="Boilie Stops Brown Dumbell" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/boilie-stops-brown-dumbell/"><img src="https://castline-europe.vercel.app/images/ucTF1s-DMNo.jpg" alt="Boilie Stops Brown Dumbell" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/boilie-stops-brown-dumbell/">Boilie Stops Brown Dumbell</a><p>Dumbell hair stops; brown</p>
 <p class="price" data-eur="2.99">€2,99</p>
 <button class="button" data-add="boilie-stops-brown-dumbell" data-name="Boilie Stops Brown Dumbell" data-price="2.99">Add to cart</button>
 <button class="button alt" data-wish="boilie-stops-brown-dumbell">♡ Wishlist</button></div></div><div class="card" data-cat="carp-fishing" data-name="Boilie Stops Clear Round" data-price="2.99">
-<a href="https://castline-europe.vercel.app/product/boilie-stops-clear-round/"><img src="https://castline-europe.vercel.app/images/UivGzIDhVyw.jpg" alt="Boilie Stops Clear Round" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/boilie-stops-clear-round/"><img src="https://castline-europe.vercel.app/images/ZWF1DVAXXLY.jpg" alt="Boilie Stops Clear Round" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/boilie-stops-clear-round/">Boilie Stops Clear Round</a><p>Round hair stops; clear</p>
 <p class="price" data-eur="2.99">€2,99</p>
 <button class="button" data-add="boilie-stops-clear-round" data-name="Boilie Stops Clear Round" data-price="2.99">Add to cart</button>
 <button class="button alt" data-wish="boilie-stops-clear-round">♡ Wishlist</button></div></div><div class="card" data-cat="carp-fishing" data-name="Baiting Needle Fine" data-price="3.49">
-<a href="https://castline-europe.vercel.app/product/baiting-needle-fine/"><img src="https://castline-europe.vercel.app/images/PTWiAcYnkWw.jpg" alt="Baiting Needle Fine" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/baiting-needle-fine/"><img src="https://castline-europe.vercel.app/images/nplwSG3SFnw.jpg" alt="Baiting Needle Fine" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/baiting-needle-fine/">Baiting Needle Fine</a><p>Fine baiting needle for small hookbaits</p>
 <p class="price" data-eur="3.49">€3,49</p>
 <button class="button" data-add="baiting-needle-fine" data-name="Baiting Needle Fine" data-price="3.49">Add to cart</button>
 <button class="button alt" data-wish="baiting-needle-fine">♡ Wishlist</button></div></div><div class="card" data-cat="carp-fishing" data-name="Baiting Drill Heavy" data-price="3.99">
-<a href="https://castline-europe.vercel.app/product/baiting-drill-heavy/"><img src="https://castline-europe.vercel.app/images/ZGRB8TMT6zQ.jpg" alt="Baiting Drill Heavy" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/baiting-drill-heavy/"><img src="https://castline-europe.vercel.app/images/CiYaInyTvwU.jpg" alt="Baiting Drill Heavy" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/baiting-drill-heavy/">Baiting Drill Heavy</a><p>Heavy bait drill for hard boilies</p>
 <p class="price" data-eur="3.99">€3,99</p>
 <button class="button" data-add="baiting-drill-heavy" data-name="Baiting Drill Heavy" data-price="3.99">Add to cart</button>
 <button class="button alt" data-wish="baiting-drill-heavy">♡ Wishlist</button></div></div><div class="card" data-cat="carp-fishing" data-name="Anti-Tangle Sleeves Long" data-price="3.99">
-<a href="https://castline-europe.vercel.app/product/anti-tangle-sleeves-long/"><img src="https://castline-europe.vercel.app/images/w6Jo2kstu5M.jpg" alt="Anti-Tangle Sleeves Long" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/anti-tangle-sleeves-long/"><img src="https://castline-europe.vercel.app/images/GMGPFGV5qvY.jpg" alt="Anti-Tangle Sleeves Long" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/anti-tangle-sleeves-long/">Anti-Tangle Sleeves Long</a><p>Long anti-tangle sleeves</p>
 <p class="price" data-eur="3.99">€3,99</p>
 <button class="button" data-add="anti-tangle-sleeves-long" data-name="Anti-Tangle Sleeves Long" data-price="3.99">Add to cart</button>
 <button class="button alt" data-wish="anti-tangle-sleeves-long">♡ Wishlist</button></div></div><div class="card" data-cat="carp-fishing" data-name="Rig Rings Small" data-price="3.49">
-<a href="https://castline-europe.vercel.app/product/rig-rings-small/"><img src="https://castline-europe.vercel.app/images/jxAoXBqwbAI.jpg" alt="Rig Rings Small" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/rig-rings-small/"><img src="https://castline-europe.vercel.app/images/HJhGcU_IbsQ.jpg" alt="Rig Rings Small" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/rig-rings-small/">Rig Rings Small</a><p>Small rig rings for blow-back rigs</p>
 <p class="price" data-eur="3.49">€3,49</p>
 <button class="button" data-add="rig-rings-small" data-name="Rig Rings Small" data-price="3.49">Add to cart</button>
 <button class="button alt" data-wish="rig-rings-small">♡ Wishlist</button></div></div><div class="card" data-cat="carp-fishing" data-name="Hook Beads Clear" data-price="2.99">
-<a href="https://castline-europe.vercel.app/product/hook-beads-clear/"><img src="https://castline-europe.vercel.app/images/86gwJv3rd-M.jpg" alt="Hook Beads Clear" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/hook-beads-clear/"><img src="https://castline-europe.vercel.app/images/UivGzIDhVyw.jpg" alt="Hook Beads Clear" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/hook-beads-clear/">Hook Beads Clear</a><p>Hook beads for hair rigs</p>
 <p class="price" data-eur="2.99">€2,99</p>
 <button class="button" data-add="hook-beads-clear" data-name="Hook Beads Clear" data-price="2.99">Add to cart</button>
 <button class="button alt" data-wish="hook-beads-clear">♡ Wishlist</button></div></div><div class="card" data-cat="carp-fishing" data-name="Shrink Tube Assorted" data-price="3.99">
-<a href="https://castline-europe.vercel.app/product/shrink-tube-assorted/"><img src="https://castline-europe.vercel.app/images/MhcWRAtSsro.jpg" alt="Shrink Tube Assorted" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/shrink-tube-assorted/"><img src="https://castline-europe.vercel.app/images/PTWiAcYnkWw.jpg" alt="Shrink Tube Assorted" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/shrink-tube-assorted/">Shrink Tube Assorted</a><p>Shrink tube for line aligners</p>
 <p class="price" data-eur="3.99">€3,99</p>
 <button class="button" data-add="shrink-tube-assorted" data-name="Shrink Tube Assorted" data-price="3.99">Add to cart</button>
 <button class="button alt" data-wish="shrink-tube-assorted">♡ Wishlist</button></div></div><div class="card" data-cat="carp-fishing" data-name="Tungsten Putty Green" data-price="5.99">
-<a href="https://castline-europe.vercel.app/product/tungsten-putty-green/"><img src="https://castline-europe.vercel.app/images/6xpD1s4tymA.jpg" alt="Tungsten Putty Green" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/tungsten-putty-green/"><img src="https://castline-europe.vercel.app/images/ZGRB8TMT6zQ.jpg" alt="Tungsten Putty Green" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/tungsten-putty-green/">Tungsten Putty Green</a><p>Tungsten putty for rig balancing</p>
 <p class="price" data-eur="5.99">€5,99</p>
 <button class="button" data-add="tungsten-putty-green" data-name="Tungsten Putty Green" data-price="5.99">Add to cart</button>
 <button class="button alt" data-wish="tungsten-putty-green">♡ Wishlist</button></div></div><div class="card" data-cat="carp-fishing" data-name="Line Aligners Kickers" data-price="3.49">
-<a href="https://castline-europe.vercel.app/product/line-aligners-kickers/"><img src="https://castline-europe.vercel.app/images/Hvi8q5OwXII.jpg" alt="Line Aligners Kickers" loading="lazy"></a>
+<a href="https://castline-europe.vercel.app/product/line-aligners-kickers/"><img src="https://castline-europe.vercel.app/images/w6Jo2kstu5M.jpg" alt="Line Aligners Kickers" loading="lazy"></a>
 <div><a class="name" href="https://castline-europe.vercel.app/product/line-aligners-kickers/">Line Aligners Kickers</a><p>Kicker line aligners</p>
 <p class="price" data-eur="3.49">€3,49</p>
 <button class="button" data-add="line-aligners-kickers" data-name="Line Aligners Kickers" data-price="3.49">Add to cart</button>
@@ -134,13 +137,15 @@ document.querySelectorAll('[data-add]').forEach(b=>b.addEventListener('click',()
 document.querySelectorAll('[data-wish]').forEach(b=>b.addEventListener('click',()=>{let w=get(WISH,[]);w=w.includes(b.dataset.wish)?w.filter(x=>x!==b.dataset.wish):[...w,b.dataset.wish];set(WISH,w);counts();b.textContent=w.includes(b.dataset.wish)?'♥ Saved':'♡ Wishlist';}));
 counts();
 const grid=document.querySelector('.shop-grid');
-function applyShop(){if(!grid)return;const q=(document.querySelector('#q')?.value||'').toLowerCase();const f=document.querySelector('.chip.on')?.dataset.filter||'all';
- grid.querySelectorAll('.card').forEach(card=>{card.style.display=((f==='all'||card.dataset.cat===f)&&card.dataset.name.toLowerCase().includes(q))?'':'none';});
+const params=new URLSearchParams(location.search);const q0=params.get('q');const qInput=document.querySelector('#q');if(q0&&qInput)qInput.value=q0;
+function applyShop(){if(!grid)return;const q=(document.querySelector('#q')?.value||'').toLowerCase();const f=document.querySelector('.chip.on')?.dataset.filter||'all';let visible=0;
+ grid.querySelectorAll('.card').forEach(card=>{const show=((f==='all'||card.dataset.cat===f)&&card.dataset.name.toLowerCase().includes(q));card.style.display=show?'':'none';if(show)visible++;});
+ const rc=document.querySelector('#result-count');if(rc)rc.textContent=visible+' product'+(visible===1?'':'s')+' found';
  const s=document.querySelector('#sort')?.value;const cards=[...grid.querySelectorAll('.card')];
  if(s==='low')cards.sort((a,b)=>a.dataset.price-b.dataset.price);if(s==='high')cards.sort((a,b)=>b.dataset.price-a.dataset.price);if(s==='name')cards.sort((a,b)=>a.dataset.name.localeCompare(b.dataset.name));
  cards.forEach(c=>grid.appendChild(c));}
 document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');applyShop();}));
-document.querySelector('#q')?.addEventListener('input',applyShop);document.querySelector('#sort')?.addEventListener('change',applyShop);
+document.querySelector('#q')?.addEventListener('input',applyShop);document.querySelector('#q')?.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();applyShop();}});document.querySelector('#search-btn')?.addEventListener('click',applyShop);document.querySelector('#sort')?.addEventListener('change',applyShop);applyShop();
 const cartBox=document.querySelector('#cart-box');
 if(cartBox){function render(){const c=get(CART,[]);if(!c.length){cartBox.innerHTML='<p>Your cart is empty.</p>';return;}let t=0;
  cartBox.innerHTML=c.map((i,x)=>{t+=i.price*i.qty;return `<div class="card" style="margin-bottom:1rem"><div><a class="name" href="/product/${i.slug}/">${i.name}</a><p class="price">${money(i.price*i.qty)}</p><p>Qty <button data-dec="${x}">−</button> ${i.qty} <button data-inc="${x}">+</button> <button data-del="${x}">Remove</button></p></div></div>`;}).join('')+`<h2>Total: ${money(t)}</h2><p>Delivery and taxes are confirmed at checkout before payment.</p>`;
