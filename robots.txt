@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://castline-europe.vercel.app/sitemap.xml
+Sitemap: https://baitandtackle.store/sitemap.xml
